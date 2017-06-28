@@ -4,7 +4,7 @@ Welcome to the zworkflow wiki!
 
 ## Remote Branch:
 ### **Shared branch:**
-- Master (Production version merged only for a new release)
+- Master (Production version merged only from test branch in case of a new release)
 - Test   (Test version merged only from developer branch)
 ### **Personal branch:**
 - svil-sandro (single developer branch)
@@ -46,7 +46,7 @@ Welcome to the zworkflow wiki!
 ## **Restrictions**
 
 **- Never push or merge directly from local to origin/test or origin master.**
-**- Merging origin/master ONLY from origin/test.**
+**- Merging origin/master ONLY from origin/test and ONLY AFTER having tested positively the origin/test branch.**
 
 ***
 # Guides
