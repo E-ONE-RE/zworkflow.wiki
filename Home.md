@@ -16,17 +16,17 @@ Welcome to the zworkflow wiki!
 
 ## **GitFlow**
 
-PUSH from local to origin
+PUSH from local to origin:
 Stage all file / comment / commit and push
 
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
 
 ***
+MERGE from GitHub web/desktop: create a pull request and merge
+- From origin/svil-sandro   **MERGE**  to origin/test (base)
+- From origin/svil-marco    **MERGE**  to origin/test (base)
 
-- From origin/svil-sandro   **MERGE**  to origin/test
-- From origin/svil-marco    **MERGE**  to origin/test
-
-- From origin/test          **MERGE**  to origin/master
+- From origin/test          **MERGE**  to origin/master (base)
 
 
