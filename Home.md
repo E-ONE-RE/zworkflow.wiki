@@ -2,17 +2,17 @@ Welcome to the zworkflow wiki!
 
 # **GitHub Flow**
 
-Remote Branch:
+## Remote Branch:
 - Master
 - Test
 - svil-sandro
 - svil-marco
 
-Local Branch:
-svil-sandro (Sandro's developments) 
-svil-marco (Marco's developments)
-test (only for testing)
-master (only for testing)
+## Local Branch:
+- svil-sandro (Sandro's developments) 
+- svil-marco (Marco's developments)
+- test (only for testing)
+- master (only for testing)
 
 From local/svil-sandro PUSH to origin/svil-sandro
 From local/svil-marco PUSH to origin/svil-marco
