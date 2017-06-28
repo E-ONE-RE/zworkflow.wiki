@@ -39,7 +39,7 @@ Welcome to the zworkflow wiki!
 [Resolving conflicts](https://help.github.com/articles/resolving-a-merge-conflict-on-github/)
 - After a merge from developer branch to origin/test reset your local developer branch from origin/test.
 
-- In case of new release: 
+In case of new release: 
 - origin/master  **MERGE** from origin/test
 
 ***
