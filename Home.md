@@ -14,12 +14,12 @@ Welcome to the zworkflow wiki!
 - test (only for testing)
 - master (only for testing)
 
-From local/svil-sandro PUSH to origin/svil-sandro
-From local/svil-marco PUSH to origin/svil-marco
+From local/svil-sandro    **PUSH**   to origin/svil-sandro
+From local/svil-marco     **PUSH**   to origin/svil-marco
 
-from origin/svil-sandro MERGE to origin/test
-from origin/svil-marco MERGE to origin/test
+from origin/svil-sandro   **MERGE**  to origin/test
+from origin/svil-marco    **MERGE**  to origin/test
 
-from origin/test MERGE to origin/master
+from origin/test          **MERGE**  to origin/master
 
 
