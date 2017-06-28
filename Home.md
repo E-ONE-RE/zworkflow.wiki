@@ -51,8 +51,8 @@ In case of new release:
 
 ## **Restrictions**
 
-**- Never push or merge directly from local to origin/test or origin master.**
-**- Merging origin/master ONLY from origin/test and ONLY AFTER having tested positively the origin/test branch.**
+- Never push or merge directly from local to origin/test or origin master.
+- Merging origin/master ONLY from origin/test and ONLY AFTER having tested positively the origin/test branch.
 
 ***
 ## Guides
