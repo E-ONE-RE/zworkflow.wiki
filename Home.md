@@ -44,7 +44,7 @@ Welcome to the zworkflow wiki!
 
 ***
 
-# Reset local branch to match remote branch
+## # Reset local branch to match remote branch
 - From SapWebIde select the local/branch to reset, fetch, reset, select remote branch, select Hard reset.
 
 ***
