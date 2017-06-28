@@ -3,10 +3,12 @@ Welcome to the zworkflow wiki!
 # **GitHub Flow**
 
 ## Remote Branch:
-- Master
-- Test
-- svil-sandro
-- svil-marco
+Shared branch:
+- Master (Production version merged only for a new release)
+- Test   (Test version merged only from developer branch)
+Single branch:
+- svil-sandro (single developer branch)
+- svil-marco (single developer branch)
 
 ## Local Branch:
 - svil-sandro (Sandro's developments) 
@@ -40,7 +42,8 @@ Welcome to the zworkflow wiki!
 
 ## **Restrictions**
 
-- Never push or merge directly from local to origin/test or origin master
+- Never push or merge directly from local to origin/test or origin master.
+- Merging the Master branch ONLY from origin/test.
 
 ***
 
