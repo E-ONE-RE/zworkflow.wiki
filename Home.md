@@ -3,10 +3,10 @@ Welcome to the zworkflow wiki!
 # **GitHub Flow**
 
 ## Remote Branch:
-Shared branch:
+**Shared branch:**
 - Master (Production version merged only for a new release)
 - Test   (Test version merged only from developer branch)
-Single branch:
+**Single branch:**
 - svil-sandro (single developer branch)
 - svil-marco (single developer branch)
 
