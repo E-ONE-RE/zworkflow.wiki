@@ -1,6 +1,6 @@
 Welcome to the zworkflow wiki!
 
-GitHub Flow
+# **GitHub Flow**
 
 Remote Branch:
 - Master
