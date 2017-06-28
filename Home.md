@@ -14,7 +14,7 @@ Welcome to the zworkflow wiki!
 - test (only for testing)
 - master (only for testing)
 
-## **GitFlow**
+## **GitFlow rules for push and merge**
 
 ### **PUSH** 
 - From local to origin: Stage all file / comment / commit and push
