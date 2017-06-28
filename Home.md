@@ -16,8 +16,12 @@ Welcome to the zworkflow wiki!
 
 ## **GitFlow**
 
+PUSH from local to origin
+Stage all file / comment / commit and push
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
+
+***
 
 - From origin/svil-sandro   **MERGE**  to origin/test
 - From origin/svil-marco    **MERGE**  to origin/test
