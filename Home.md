@@ -14,7 +14,7 @@ Welcome to the zworkflow wiki!
 - test (only for testing)
 - master (only for testing)
 
-**GitFlow**
+## **GitFlow**
 
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
