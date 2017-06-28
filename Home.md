@@ -49,5 +49,5 @@ Welcome to the zworkflow wiki!
 **- Merging origin/master ONLY from origin/test.**
 
 ***
-
-[GitHub on SapWebIde Guide](https://help.hana.ondemand.com/webide/frameset.htm?4eddb4cfc29946f6b059306cbdfcb392.html)
+# Guides
+- [GitHub on SapWebIde Guide](https://help.hana.ondemand.com/webide/frameset.htm?4eddb4cfc29946f6b059306cbdfcb392.html)
