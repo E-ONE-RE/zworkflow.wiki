@@ -17,6 +17,7 @@ Welcome to the zworkflow wiki!
 ## **GitFlow rules for push and merge**
 
 ### **PUSH** 
+- Synchronize changes from local branch to remote branch
 - From local to origin: Stage all file / comment / commit and push
 
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
