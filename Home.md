@@ -15,8 +15,8 @@ Welcome to the zworkflow wiki!
 ## Local Branch:
 - svil-sandro (Sandro's developments) 
 - svil-marco (Marco's developments)
-- test (only for testing)
-- master (only for testing)
+- test (created only for testing purpose)
+- master (created only for testing purpose)
 
 ## **GitFlow rules for push and merge**
 
@@ -32,14 +32,20 @@ Welcome to the zworkflow wiki!
 ### Merge changes from remote branch
 - Open GitHub web/desktop: create a pull request and merge from origin developer branch to origin/test and then from origin/test to origin/master.
 
-- From origin/svil-sandro   **MERGE**  to origin/test (base)
-- From origin/svil-marco    **MERGE**  to origin/test (base)
+- origin/test **MERGE** From origin/svil-sandro    
+- origin/test **MERGE** From origin/svil-marco 
 
 - Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts).
 [Resolving conflicts](https://help.github.com/articles/resolving-a-merge-conflict-on-github/)
+- After a merge from developer branch to origin/test reset your local developer branch from origin/test.
 
-- From origin/test          **MERGE**  to origin/master (base)
+- In case of new release: 
+- origin/master  **MERGE** from origin/test
 
+***
+
+# Reset local branch to match remote branch
+- From SapWebIde select the local/branch to reset, fetch, reset, select remote branch, select Hard reset.
 
 ***
 
