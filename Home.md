@@ -6,7 +6,7 @@ Welcome to the zworkflow wiki!
 ### **Shared branch:**
 - Master (Production version merged only for a new release)
 - Test   (Test version merged only from developer branch)
-### **Single branch:**
+### **Personal branch:**
 - svil-sandro (single developer branch)
 - svil-marco (single developer branch)
 
@@ -20,7 +20,7 @@ Welcome to the zworkflow wiki!
 
 ### **PUSH** 
 ### Synchronize changes from local branch to remote branch
-- From local to origin: Stage all file / comment / commit and push
+- From local developer branch to origin developer branch: Stage all file / comment / commit and push
 
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
@@ -28,12 +28,13 @@ Welcome to the zworkflow wiki!
 ***
 ### **MERGE** 
 ### Merge changes from remote branch
-- Open GitHub web/desktop: create a pull request and merge
+- Open GitHub web/desktop: create a pull request and merge from origin developer branch to origin/test and then from origin/test to origin/master.
 
 - From origin/svil-sandro   **MERGE**  to origin/test (base)
 - From origin/svil-marco    **MERGE**  to origin/test (base)
 
-- Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts)
+- Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts).
+[Resolving conflicts](https://help.github.com/articles/resolving-a-merge-conflict-on-github/)
 
 - From origin/test          **MERGE**  to origin/master (base)
 
@@ -42,8 +43,8 @@ Welcome to the zworkflow wiki!
 
 ## **Restrictions**
 
-- Never push or merge directly from local to origin/test or origin master.
-- Merging the Master branch ONLY from origin/test.
+**- Never push or merge directly from local to origin/test or origin master.**
+**- Merging origin/master ONLY from origin/test.**
 
 ***
 
