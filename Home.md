@@ -30,3 +30,12 @@ MERGE from GitHub web/desktop: create a pull request and merge
 - From origin/test          **MERGE**  to origin/master (base)
 
 
+***
+
+**Restrictions**
+
+- Never push or merge directly from local to origin/test or origin master
+
+***
+
+[GitHub on SapWebIde Guide](https://help.hana.ondemand.com/webide/frameset.htm?4eddb4cfc29946f6b059306cbdfcb392.html)
