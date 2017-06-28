@@ -16,14 +16,14 @@ Welcome to the zworkflow wiki!
 
 ## **GitFlow**
 
-**PUSH** from local to origin:
+### **PUSH** from local to origin:
 Stage all file / comment / commit and push
 
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
 
 ***
-**MERGE** from GitHub web/desktop: create a pull request and merge
+### **MERGE** from GitHub web/desktop: create a pull request and merge
 - From origin/svil-sandro   **MERGE**  to origin/test (base)
 - From origin/svil-marco    **MERGE**  to origin/test (base)
 - Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts)
@@ -33,7 +33,7 @@ Stage all file / comment / commit and push
 
 ***
 
-**Restrictions**
+## **Restrictions**
 
 - Never push or merge directly from local to origin/test or origin master
 
