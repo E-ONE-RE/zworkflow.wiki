@@ -44,7 +44,7 @@ Welcome to the zworkflow wiki!
 
 ***
 
-## # Reset local branch to match remote branch
+## Reset local branch to match remote branch
 - From SapWebIde select the local/branch to reset, fetch, reset, select remote branch, select Hard reset.
 
 ***
@@ -55,5 +55,5 @@ Welcome to the zworkflow wiki!
 **- Merging origin/master ONLY from origin/test and ONLY AFTER having tested positively the origin/test branch.**
 
 ***
-# Guides
+## Guides
 - [GitHub on SapWebIde Guide](https://help.hana.ondemand.com/webide/frameset.htm?4eddb4cfc29946f6b059306cbdfcb392.html)
