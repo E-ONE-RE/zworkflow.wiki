@@ -18,6 +18,7 @@ Welcome to the zworkflow wiki!
 
 PUSH from local to origin
 Stage all file / comment / commit and push
+
 - From local/svil-sandro    **PUSH**   to origin/svil-sandro
 - From local/svil-marco     **PUSH**   to origin/svil-marco
 
