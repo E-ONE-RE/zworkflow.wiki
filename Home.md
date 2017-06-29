@@ -32,15 +32,15 @@ Welcome to the zworkflow wiki!
 ### Merge changes from remote branch to remote branch
 - Open GitHub web/desktop: create a pull request and merge from origin developer branch to origin/test and then from origin/test to origin/master.
 
-- origin/test **MERGE** From origin/svil-sandro    
-- origin/test **MERGE** From origin/svil-marco 
+- origin/test (base) **MERGE** From origin/svil-sandro    
+- origin/test (base) **MERGE** From origin/svil-marco 
 
 - Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts).
 [Resolving conflicts](https://help.github.com/articles/resolving-a-merge-conflict-on-github/)
 - After a merge from developer branch to origin/test **RESET** your local developer branch from origin/test.
 
 In case of new release: 
-- origin/master  **MERGE** from origin/test
+- origin/master (base) **MERGE** from origin/test
 
 ***
 
