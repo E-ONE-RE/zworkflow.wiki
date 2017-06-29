@@ -29,7 +29,7 @@ Welcome to the zworkflow wiki!
 
 ***
 ### **MERGE** 
-### Merge changes from remote branch
+### Merge changes from remote branch to remote branch
 - Open GitHub web/desktop: create a pull request and merge from origin developer branch to origin/test and then from origin/test to origin/master.
 
 - origin/test **MERGE** From origin/svil-sandro    
