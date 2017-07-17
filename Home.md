@@ -37,7 +37,7 @@ Welcome to the zworkflow wiki!
 
 - Resolve conflicts if appens, from GitHub editor (simple conflicts) or GitHube desktop (complex conflicts).
 [Resolving conflicts](https://help.github.com/articles/resolving-a-merge-conflict-on-github/)
-- After a merge from developer branch to origin/test **RESET** your local developer branch from origin/test.
+- After a merge from developer branch to origin/test **RESET** your local developer branch from origin/test and push to remote developer branch.
 
 In case of new release: 
 - origin/master (base) **MERGE** from origin/test
